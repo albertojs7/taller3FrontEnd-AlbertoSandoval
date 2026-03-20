@@ -1,0 +1,11 @@
+.footer {
+    background: #111111;
+    color: #777777;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 14px;
+}
+
+.brand {
+    color: #ff4d6d;
+}

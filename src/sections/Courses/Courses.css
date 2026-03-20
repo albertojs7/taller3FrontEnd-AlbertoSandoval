@@ -1,0 +1,26 @@
+.courses {
+    background: #F8F9FA;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.courses-grid {
+    width: 80%;
+    margin: 60px auto 40px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.courses-title {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.courses-subtitle {
+    font-size: 16px;
+    color: #777777;
+    margin-bottom: 40px;
+}
+
+

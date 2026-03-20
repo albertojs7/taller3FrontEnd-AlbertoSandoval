@@ -1,0 +1,48 @@
+.not-found-section {
+    background: linear-gradient(135deg, #1A1B30 0%, #112F58 100%);
+    min-height: 80vh;
+    padding-top: 8rem;
+    padding-bottom: 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.not-found-title {
+    font-size: 8rem;
+    color: #E94560;
+    margin-bottom: 0px;
+    line-height: 1;
+    font-weight: 800;
+}
+
+.not-found-subtitle {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.not-found-text {
+    font-size: 1.2rem;
+    color: #AAAAAA;
+    margin-bottom: 2.5rem;
+}
+
+.not-found-link {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #E94560;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.not-found-link:hover {
+    background-color: white;
+    color: #E94560;
+}

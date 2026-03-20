@@ -1,0 +1,43 @@
+.studentsCounter {
+  background: #1A1A2E;
+  color: white;
+  text-align: center;
+  padding: 80px 0;
+}
+
+.studentsCounter-box {
+  margin: 30px auto;
+  width: 250px;
+  background: #16213E;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 12px;
+}
+
+.count {
+  font-size: 40px;
+  font-weight: bold;
+  color: #E94560;
+}
+
+.studentsCounter-title {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.studentsCounter-subtitle {
+  font-size: 16px;
+  color: #AAAAAA;
+}
+
+.studentsCounter-footer {
+  font-size: 16px;
+  color: #AAAAAA;
+  margin-top: 20px;
+}
+
+.counter-button {
+  padding: 0;
+}
